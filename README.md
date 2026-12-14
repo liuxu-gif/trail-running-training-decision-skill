@@ -1,8 +1,10 @@
 # Trail Running Training Decision Skill
 
-**v2.5.0｜周期审计、个性化测试与专项力量转化版**
+**v2.7.0｜越野训练决策与个体评估**
 
-同步作者 Notion v2.5（2026-10-26），合并 v2.3.6–v2.5 的通用增量。
+首次使用可以直接说：「最近每周跑两三次，最长约一小时，只有平路，想准备第一次越野。请给我下一周的起点，并判断需要哪些评估。」也可描述今天要做的课、近期负荷和当前状态，直接获得单课建议。见 [使用与迁移说明](INSTALL.md)。
+
+本版同步 Notion v2.7，包括课型、补给、停训与下坡后跑动复核，以及 AeT/AnT 与临界模型修正。
 
 ## v2.5.0 更新
 
@@ -68,32 +70,11 @@
 - 提供个性化、恢复、力量周期和同期训练四个引擎；
 - 提供 Runner Profile、Race Profile 和 Assessment Screen。
 
-## 使用顺序
-
-1. `SKILL.md`
-2. `docs/personalization-engine.md`
-3. `docs/recovery-decision-engine.md`
-4. `docs/strength-periodization.md`
-5. `docs/concurrent-training-engine.md`
-6. `docs/mountain-long-run-engine.md`
-7. `templates/runner-profile-template.md`
-8. `templates/race-profile-template.md`
-9. `templates/assessment-screen.md`
-
-首次评估或阶段复评时，按 `docs/testing-and-calibration.md` 决定是否测试，使用 `templates/test-record-template.md` 记录。周类型、质量课与减量按 `docs/periodization-and-quality.md` 处理；无需每次加载全部文档。
-
-## 安装提示语
-
-```text
-请读取本仓库的 SKILL.md、docs 和 templates。
-把 SKILL.md 作为总规则，把 docs 作为决策引擎。
-在我填写 Runner Profile、Race Profile 和 Assessment Screen 之前，
-不要给出完整高阶训练计划，也不要把 examples 当成默认课表。
-```
+从 [SKILL.md](SKILL.md) 进入，按问题读取相关规则。首次评估优先复用已有训练与赛事记录，需要新测试时再使用 [测试记录模板](templates/test-record-template.md)。
 
 ## 安全边界
 
-本项目不替代医生、物理治疗师或专业教练。出现胸痛、晕厥、发热、走路疼痛、疼痛改变跑姿、疑似应力性损伤或神经症状时，应停止高负荷训练并寻求专业帮助。
+停运动、就医和恢复活动的判断见 [恢复决策](docs/recovery-decision-engine.md#五红灯)。
 
 ## License
 
